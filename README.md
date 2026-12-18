@@ -1,9 +1,9 @@
-# FilmRoom 문서
+# FilmRoom Docs
 
-필름룸 고객지원 및 개인정보 처리방침의 한국어·영어·일본어 HTML 원본입니다.
+필름룸 공식 고객지원과 개인정보 처리방침입니다. 한국어, English, 日本語를 제공합니다.
 
-- [문서 홈](index.html)
-- [고객지원 · Support · サポート](support.html)
-- [개인정보 처리방침 · Privacy Policy · プライバシーポリシー](privacy.html)
+- [문서 홈](https://jawoongku.github.io/FilmRoom-Docs/)
+- [고객지원 · Support · サポート](https://jawoongku.github.io/FilmRoom-Docs/support.html)
+- [개인정보 처리방침 · Privacy policy · プライバシーポリシー](https://jawoongku.github.io/FilmRoom-Docs/privacy.html)
 
-현재 검토본입니다. 공식 문의처와 처리방침이 확정되기 전에는 App Store 제출 URL로 사용하지 않습니다. 로컬에서 `index.html`을 브라우저로 열어 미리 볼 수 있습니다.
+운영: SideSideDev · 문의: [contact@sidesidedev.com](mailto:contact@sidesidedev.com)
